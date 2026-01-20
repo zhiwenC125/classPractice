@@ -131,7 +131,6 @@ class MonitorSystem {
             for(auto &s: sensor){
                 if(s != nullptr) delete s;
             }
-
             sensor.clear();
             std::cout << "ALL the sensors have been released" << std::endl;
         }
